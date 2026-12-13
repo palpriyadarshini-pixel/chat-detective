@@ -1,0 +1,103 @@
+
+> chat-detective@1.0.0 test
+> npm run build && node --test tests/*.test.mjs
+
+
+> chat-detective@1.0.0 build
+> tsc -p tsconfig.json && node scripts.mjs && node standalone.mjs
+
+TAP version 13
+# Subtest: WhatsApp export timestamp and sender
+ok 1 - WhatsApp export timestamp and sender
+  ---
+  duration_ms: 1.209734
+  type: 'test'
+  ...
+# Subtest: Bracketed export and multiline continuation
+ok 2 - Bracketed export and multiline continuation
+  ---
+  duration_ms: 0.328693
+  type: 'test'
+  ...
+# Subtest: Relative dates and explicit times
+ok 3 - Relative dates and explicit times
+  ---
+  duration_ms: 1.579868
+  type: 'test'
+  ...
+# Subtest: Indian date order, invalid dates, unspecified times
+ok 4 - Indian date order, invalid dates, unspecified times
+  ---
+  duration_ms: 0.228672
+  type: 'test'
+  ...
+# Subtest: Academic categories and noise
+ok 5 - Academic categories and noise
+  ---
+  duration_ms: 0.660821
+  type: 'test'
+  ...
+# Subtest: Provided sample: four tasks, revision, duplicate, context
+ok 6 - Provided sample: four tasks, revision, duplicate, context
+  ---
+  duration_ms: 5.594967
+  type: 'test'
+  ...
+# Subtest: Timestamp, not reference, controls relative dates
+ok 7 - Timestamp, not reference, controls relative dates
+  ---
+  duration_ms: 0.372058
+  type: 'test'
+  ...
+# Subtest: Rumoured changes do not overwrite confirmed date
+ok 8 - Rumoured changes do not overwrite confirmed date
+  ---
+  duration_ms: 0.288443
+  type: 'test'
+  ...
+# Subtest: Official cancellation retains record
+ok 9 - Official cancellation retains record
+  ---
+  duration_ms: 0.349033
+  type: 'test'
+  ...
+# Subtest: Contextual answer supplies missing deadline
+ok 10 - Contextual answer supplies missing deadline
+  ---
+  duration_ms: 0.454561
+  type: 'test'
+  ...
+# Subtest: Dynamic priority in selected zone
+ok 11 - Dynamic priority in selected zone
+  ---
+  duration_ms: 12.687508
+  type: 'test'
+  ...
+# Subtest: Calendar date-only export and CSV real data
+ok 12 - Calendar date-only export and CSV real data
+  ---
+  duration_ms: 0.850084
+  type: 'test'
+  ...
+# Subtest: Empty chat and category filters
+ok 13 - Empty chat and category filters
+  ---
+  duration_ms: 0.294351
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 83.932956
+
+> chat-detective@1.0.0 check
+> tsc -p tsconfig.json --noEmit
+
+width [390, 390]
+width [390, 390]
+PASS: browser workflow, sample, evidence, persistence, search, view mode, manual creation, edit, delete, calendar export, archives, TXT upload, mobile navigation and no page errors.

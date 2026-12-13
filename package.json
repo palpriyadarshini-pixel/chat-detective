@@ -1,0 +1,16 @@
+{
+  "name": "chat-detective",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node scripts.mjs && node standalone.mjs",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "dev": "npm run build && node server.mjs",
+    "start": "node server.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}
